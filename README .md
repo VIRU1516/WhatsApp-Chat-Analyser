@@ -55,7 +55,7 @@ WhatsApp-Chat-Analyser/
 ### 1. Clone the Repository
 
 ``` bash
-git clone [(https://whatsapp-chat-analyser-8flyappbc9yefputmbe5e3j.streamlit.app/)]
+git clone [(https://github.com/VIRU1516/WhatsApp-Chat-Analyser.git)]
 ```
 
 ### 2. Navigate to the Project Directory
